@@ -1,0 +1,168 @@
+/* ============================================================
+   Avelion Developers - Main CSS
+   ------------------------------------------------------------
+   Contiene:
+   - Reset / normalize
+   - Tipografía base
+   - Colores y layout generales
+   - Estilos base para secciones
+============================================================= */
+
+/* ============================
+   RESET / NORMALIZE
+============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: var(--font-size-base);
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-regular);
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+/* Estilo general para todos los <strong> del sitio */
+strong {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+/* ============================
+   IMÁGENES Y MEDIA
+============================ */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ============================
+   CONTENEDORES Y UTILIDADES BÁSICAS
+============================ */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.btn {
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-pill);
+  display: inline-block;
+  text-align: center;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-outline:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* ============================
+   TYPOGRAFÍA GENERAL
+============================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  color: var(--text-color);
+}
+
+p {
+  color: var(--text-light);
+  margin-bottom: var(--space-md);
+}
+
+/* ============================
+   SECCIONES GENERALES
+============================ */
+
+/* --- HERO --- */
+#hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- SERVICES --- */
+#services {
+  padding: var(--space-xl) 0;
+  background-color: var(--bg-alt);
+}
+
+.services-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* --- VALUE --- */
+.value-section {
+  position: relative;
+  padding: var(--space-xl) 0;
+  color: var(--text-color);
+}
+
+/* --- CTA --- */
+.cta-section {
+  position: relative;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  color: var(--primary-dark);
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: var(--surface-color);
+  color: var(--text-light);
+  padding: var(--space-lg) 0;
+}
+
+/* ============================
+   MEDIA QUERIES GENERALES
+============================ */
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

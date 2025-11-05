@@ -1,0 +1,99 @@
+/* ============================================================
+   Avelion Developers - Demo 4: Reporte de Productividad
+============================================================= */
+
+#prod-hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #0f0f0f, #000);
+  color: var(--text-color);
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+#prod-hero h1 {
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--space-sm);
+}
+
+#prod-hero p {
+  color: var(--text-light);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-md);
+}
+
+/* Dashboard */
+#prod-dashboard {
+  padding: var(--space-xl) 0;
+  text-align: center;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.metric-card {
+  background: var(--surface-color);
+  border-top: 6px solid var(--accent-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-md);
+  transition: transform 0.2s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+}
+
+.metric-card h3 {
+  color: var(--text-light);
+  font-size: var(--font-size-md);
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.metric-value span {
+  font-size: 1rem;
+  color: var(--text-light);
+  margin-left: 4px;
+}
+
+/* Chart */
+#productivityChart {
+  margin-top: var(--space-xl);
+  width: 100%;
+  max-width: 900px;
+  height: 300px;
+  display: block;
+  margin-inline: auto;
+  background: var(--bg-alt);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+/* CTA */
+#prod-cta {
+  background: linear-gradient(135deg, #222, #111);
+  color: var(--text-color);
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #prod-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .metric-value {
+    font-size: 1.6rem;
+  }
+}

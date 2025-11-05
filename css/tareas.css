@@ -1,0 +1,126 @@
+/* ============================================================
+   Avelion Developers - Demo 3: Panel de Tareas (Kanban)
+============================================================= */
+
+#tareas-hero {
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a, #111);
+  text-align: center;
+  color: var(--text-color);
+  padding: var(--space-xl);
+}
+
+#tareas-hero h1 {
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--space-sm);
+}
+
+#tareas-hero p {
+  color: var(--text-light);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-md);
+}
+
+/* === Kanban === */
+#kanban-board {
+  padding: var(--space-xl) 0;
+}
+
+.kanban-grid {
+  display: flex;
+  justify-content: space-around;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+  margin-top: var(--space-lg);
+}
+
+.kanban-column {
+  background: var(--surface-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  width: 300px;
+  min-height: 400px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.kanban-column h3 {
+  color: var(--accent-color);
+  margin-bottom: var(--space-md);
+  text-align: center;
+}
+
+/* Task cards */
+.task-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.task-card {
+  background: var(--bg-alt);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.task-card:hover {
+  transform: scale(1.03);
+}
+
+.task-name {
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.task-priority {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: var(--font-size-sm);
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  font-weight: bold;
+}
+
+/* Prioridades */
+.priority-alta .task-priority {
+  background-color: #ff5555;
+  color: #fff;
+}
+
+.priority-media .task-priority {
+  background-color: #ffaa33;
+  color: #fff;
+}
+
+.priority-baja .task-priority {
+  background-color: #3eb489;
+  color: #fff;
+}
+
+/* CTA */
+#tareas-cta {
+  background: linear-gradient(135deg, #222, #111);
+  color: var(--text-color);
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .kanban-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .kanban-column {
+    width: 90%;
+  }
+}

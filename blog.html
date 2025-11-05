@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Avelion Developers</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/blog.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header id="navbar"></header>
+
+  <!-- Hero del Blog -->
+  <section id="blog-hero">
+    <div class="blog-hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Recursos, ideas y <span>tecnología con propósito</span></h1>
+      <p>Explora tendencias, guías y perspectivas que impulsan la evolución digital.</p>
+    </div>
+  </section>
+
+  <!-- Contenido principal del Blog -->
+  <main id="blog" class="blog-section">
+    <div class="container">
+      <div class="blog-filter">
+        <button class="filter-btn active" data-category="all">Todos</button>
+        <button class="filter-btn" data-category="tecnologia">Tecnología</button>
+        <button class="filter-btn" data-category="estrategia">Estrategia</button>
+        <button class="filter-btn" data-category="innovacion">Innovación</button>
+      </div>
+
+      <div id="blog-grid" class="blog-grid fade-in"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/blog.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>

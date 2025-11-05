@@ -1,0 +1,216 @@
+/* ============================================================
+   Avelion Developers - Footer CSS
+   ------------------------------------------------------------
+   Diseño corporativo estructurado con efectos sutiles,
+   glow tecnológico y disposición profesional en columnas.
+============================================================= */
+
+#footer {
+  background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-color) 100%);
+  color: var(--text-muted);
+  font-family: var(--font-primary);
+  padding: var(--space-xl) var(--space-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ----------- Glow Ambiental ----------- */
+#footer::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(0, 180, 255, 0.08), transparent 70%);
+  filter: blur(120px);
+  opacity: 0.7;
+  animation: footerGlow 12s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+@keyframes footerGlow {
+  0% { transform: translateX(-50%) translateY(0); opacity: 0.8; }
+  100% { transform: translateX(-50%) translateY(30px); opacity: 0.4; }
+}
+
+/* ----------- Layout principal ----------- */
+.footer-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: var(--space-xl);
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* ----------- Columna Brand ----------- */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.footer-brand img {
+  width: 140px;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.15));
+  transition: transform 0.3s ease;
+}
+
+.footer-brand img:hover {
+  transform: scale(1.05);
+}
+
+.footer-brand h3 {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: var(--space-sm);
+  letter-spacing: 0.5px;
+}
+
+.footer-brand span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* ----------- Columna Enlaces ----------- */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.footer-links h4 {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent-color);
+  transform: translateX(3px);
+}
+
+/* ----------- Columna Contacto & Social ----------- */
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.footer-contact h4 {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+  font-size: 1rem;
+}
+
+.footer-contact p,
+.footer-contact a {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: var(--accent-color);
+}
+
+/* ----------- Social Icons ----------- */
+.footer-social {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.35s ease;
+  box-shadow: 0 0 0 rgba(0, 180, 255, 0);
+}
+
+.footer-social a img {
+  width: 18px;
+  height: 18px;
+  filter: brightness(0.9);
+  transition: filter 0.3s ease;
+}
+
+.footer-social a:hover {
+  background: rgba(0, 180, 255, 0.1);
+  box-shadow: 0 0 12px rgba(0, 180, 255, 0.3);
+  transform: translateY(-3px);
+}
+
+.footer-social a:hover img {
+  filter: brightness(1.3);
+}
+
+/* ----------- Línea divisoria ----------- */
+.footer-divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  margin: var(--space-lg) 0;
+}
+
+/* ----------- Legal ----------- */
+.footer-legal {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.footer-legal a {
+  color: var(--text-muted);
+  margin-left: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-legal a:hover {
+  color: var(--accent-color);
+}
+
+/* ----------- Responsive ----------- */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-brand,
+  .footer-links,
+  .footer-contact {
+    align-items: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}

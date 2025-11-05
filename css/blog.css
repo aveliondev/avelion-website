@@ -1,0 +1,163 @@
+/* ============================================================
+   Avelion Developers - Blog CSS
+   ------------------------------------------------------------
+   Estilo minimalista y tecnológico para la sección del blog
+============================================================ */
+
+/* --- HERO BLOG --- */
+#blog-hero {
+  position: relative;
+  background: url('../images/blog/hero-blog.png') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--text-color);
+  overflow: hidden;
+}
+
+.blog-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+#blog-hero h1 {
+  font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-md);
+  color: #fff;
+}
+
+#blog-hero h1 span {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#blog-hero p {
+  color: var(--text-light);
+  font-size: 1.1rem;
+}
+
+/* --- FILTROS --- */
+.blog-filter {
+  text-align: center;
+  margin: var(--space-xl) 0 var(--space-lg);
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: var(--space-sm) var(--space-md);
+  margin: 0 var(--space-xs);
+  border-radius: var(--radius-pill);
+  transition: var(--transition-base);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--accent-gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* --- GRID BLOG --- */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+/* --- CARD BLOG --- */
+.blog-card {
+  background: var(--surface-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-glow);
+}
+
+.blog-card-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.blog-card-content {
+  padding: var(--space-md);
+}
+
+.blog-date {
+  font-size: var(--font-size-sm);
+  color: var(--text-light);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.blog-card-content h3 {
+  color: var(--primary-light);
+  font-size: 1.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+.blog-card-content p {
+  color: var(--text-light);
+  margin-bottom: var(--space-sm);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.read-more {
+  color: var(--primary-color);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.read-more:hover {
+  color: var(--accent-color);
+}
+
+/* --- ANIMACIONES --- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(15px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  #blog-hero {
+    height: 40vh;
+  }
+
+  #blog-hero h1 {
+    font-size: 2rem;
+  }
+
+  .blog-card-content h3 {
+    font-size: 1.1rem;
+  }
+}

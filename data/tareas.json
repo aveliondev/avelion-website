@@ -1,0 +1,27 @@
+{
+  "kanban": {
+    "columns": [
+      {
+        "title": "Pendientes",
+        "tasks": [
+          { "id": 1, "name": "Brief de campaña", "priority": "alta" },
+          { "id": 2, "name": "Revisión de presupuestos", "priority": "media" }
+        ]
+      },
+      {
+        "title": "En Progreso",
+        "tasks": [
+          { "id": 3, "name": "Landing para nuevo producto", "priority": "alta" },
+          { "id": 4, "name": "Actualización de KPIs", "priority": "baja" }
+        ]
+      },
+      {
+        "title": "Completadas",
+        "tasks": [
+          { "id": 5, "name": "Análisis de tráfico web", "priority": "media" },
+          { "id": 6, "name": "Informe de resultados Q3", "priority": "alta" }
+        ]
+      }
+    ]
+  }
+}

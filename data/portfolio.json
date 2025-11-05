@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "categoria": "Marketing",
+    "titulo": "Landing Adaptativa",
+    "descripcion": "Simula segmentación de audiencias y adaptación de contenido en tiempo real.",
+    "imagen": "assets/images/demos/landing.svg",
+    "link": "demos/landing.html"
+  },
+  {
+    "id": 2,
+    "categoria": "Marketing",
+    "titulo": "Simulador de Campaña",
+    "descripcion": "Visualiza métricas de CTR, CPC y ROI desde datos simulados en JSON.",
+    "imagen": "assets/images/demos/campana.svg",
+    "link": "demos/campana.html"
+  },
+  {
+    "id": 3,
+    "categoria": "Operaciones",
+    "titulo": "Panel de Tareas",
+    "descripcion": "Gestión visual de tareas y procesos operativos, estilo kanban.",
+    "imagen": "assets/images/demos/tareas.svg",
+    "link": "demos/tareas.html"
+  },
+  {
+    "id": 4,
+    "categoria": "Operaciones",
+    "titulo": "Reporte de Productividad",
+    "descripcion": "Visualización interactiva de métricas operativas con datos JSON.",
+    "imagen": "assets/images/demos/reporte.svg",
+    "link": "demos/productividad.html"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "summary": [
+    { "name": "Tareas completadas", "value": 124, "unit": "u", "color": "#3EB489" },
+    { "name": "Horas efectivas", "value": 312, "unit": "h", "color": "#3478F6" },
+    { "name": "Cumplimiento", "value": 92, "unit": "%", "color": "#FFB400" },
+    { "name": "Eficiencia global", "value": 87, "unit": "%", "color": "#FF5555" }
+  ],
+  "trend": [
+    { "label": "Lun", "value": 75 },
+    { "label": "Mar", "value": 82 },
+    { "label": "Mié", "value": 88 },
+    { "label": "Jue", "value": 80 },
+    { "label": "Vie", "value": 93 },
+    { "label": "Sáb", "value": 85 }
+  ]
+}

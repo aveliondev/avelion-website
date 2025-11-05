@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Avelion Developers: Innovación y Tecnología Inteligente",
+    "subtitle": "Impulsamos la transformación digital de startups, pymes y empresas mexicanas con soluciones tecnológicas personalizadas, accesibles y sostenibles.",
+    "background": "assets/images/about/hero-bg.jpg"
+  },
+  "mission": {
+    "title": "Nuestra Misión",
+    "description": "Diseñamos <strong>soluciones digitales a medida</strong> que impulsan el crecimiento de nuestros clientes mediante <strong>inteligencia artificial</strong>, <strong>machine learning</strong> y estrategias tecnológicas centradas en las personas."
+  },
+  "vision": {
+    "title": "Nuestra Visión",
+    "description": "Ser un <strong>referente global</strong> en <strong>desarrollo de software inteligente</strong>, accesible y sostenible, liderando la evolución tecnológica con propósito humano."
+  },
+  "values": {
+    "background": "assets/images/about/values-bg.jpg",
+    "list": [
+      {
+        "name": "Innovación Constante",
+        "description": "Exploramos nuevas tecnologías y metodologías ágiles para ofrecer soluciones digitales futuristas, eficientes y con impacto real."
+      },
+      {
+        "name": "Transparencia y Confianza",
+        "description": "Construimos relaciones sólidas basadas en ética, comunicación clara y compromiso con resultados verificables."
+      },
+      {
+        "name": "Excelencia Técnica",
+        "description": "Nuestro estándar es la calidad: código limpio, escalable y optimizado para el rendimiento y la seguridad digital."
+      },
+      {
+        "name": "Colaboración Multidisciplinaria",
+        "description": "Integramos desarrollo, diseño, IA y estrategia para crear experiencias tecnológicas completas y efectivas."
+      },
+      {
+        "name": "Sostenibilidad Digital",
+        "description": "Creamos soluciones duraderas y eficientes que impulsan el crecimiento responsable y el equilibrio tecnológico con el entorno."
+      },
+      {
+        "name": "Orientación al Cliente",
+        "description": "Nuestro enfoque está en generar <strong>valor tangible</strong>, acompañando cada proyecto con atención humana y visión estratégica."
+      }
+    ]
+  },
+  "team": [
+    { "name": "Leonel López", "role": "CEO & Estratega Digital", "image": "assets/images/logo/logo.svg" },
+    { "name": "Equipo Avelion", "role": "CTO & Arquitecto de Software", "image": "assets/images/about/quien.svg" },
+    { "name": "Diseño Avelion", "role": "Lead UX/UI Designer", "image": "assets/images/about/quien.svg" },
+    { "name": "IA Labs", "role": "Especialista en Inteligencia Artificial & Machine Learning", "image": "assets/images/about/quien.svg" }
+  ],
+  "history": {
+    "title": "Nuestra Historia",
+    "description": "Avelion Developers nació en México con la visión de acercar la tecnología avanzada a quienes construyen el futuro. Desde nuestros inicios, hemos combinado innovación, diseño y análisis de datos para democratizar el acceso a soluciones digitales inteligentes y crear impacto real en empresas de todos los tamaños."
+  },
+  "cta": {
+    "text": "¿Listo para evolucionar tu negocio con tecnología inteligente y humana?",
+    "button": "Contáctanos hoy",
+    "link": "contact.html"
+  }
+}

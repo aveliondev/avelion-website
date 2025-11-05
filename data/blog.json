@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "titulo": "Automatización Inteligente: el nuevo motor de crecimiento empresarial",
+    "extracto": "Integra IA y automatización para reducir costos, escalar operaciones y potenciar el talento humano con propósito.",
+    "imagen": "assets/images/blog/automatizacion-inteligente.jpg",
+    "fecha": "2025-10-28",
+    "categoria": "tecnologia",
+    "keywords": ["automatización inteligente", "IA empresarial", "eficiencia operativa", "transformación digital", "Avelion Developers"],
+    "contenido": "<article><p>La <strong>automatización inteligente</strong> combina inteligencia artificial con flujos de trabajo automatizados que impulsan la <em>eficiencia, escalabilidad y productividad</em>. En <strong>Avelion Developers</strong>, aplicamos esta sinergia para construir <strong>ecosistemas digitales centrados en las personas</strong>.</p><h2>Cómo impulsa el crecimiento</h2><p>Las organizaciones que adoptan IA y automatización logran resultados medibles: reducción de costos, aceleración del <em>time-to-market</em> y experiencias digitales más fluidas. Automatizar con propósito significa <strong>entender los procesos que generan valor</strong> y diseñar flujos basados en datos.</p><figure><img src='assets/images/blog/automatizacion-dashboard.jpg' alt='Dashboard de automatización inteligente'></figure><blockquote>“La automatización inteligente no reemplaza al talento humano; lo potencia.” — Equipo de Estrategia, Avelion Developers</blockquote><h2>Casos de impacto</h2><p>Empresas que integraron nuestras soluciones reportaron una <strong>mejora del 40 % en eficiencia operativa</strong> en su primer trimestre de implementación.</p></article>"
+  },
+  {
+    "id": 2,
+    "titulo": "Diseño Minimalista con Propósito: claridad que convierte",
+    "extracto": "El diseño limpio mejora la experiencia, la retención y la percepción de marca al enfocarse en lo esencial.",
+    "imagen": "assets/images/blog/diseno-minimalista.jpg",
+    "fecha": "2025-10-28",
+    "categoria": "estrategia",
+    "keywords": ["diseño minimalista", "UX", "UI", "usabilidad", "branding digital", "Avelion Developers"],
+    "contenido": "<article><p>El <strong>diseño minimalista</strong> no se trata de vacío, sino de <em>claridad y propósito</em>. Cada elemento visual debe comunicar equilibrio y coherencia. En <strong>Avelion Developers</strong>, transformamos la simplicidad en una herramienta estratégica para amplificar la elegancia tecnológica.</p><h2>Diseño centrado en la función</h2><p>Reducir la carga cognitiva mejora la navegación, la retención y las conversiones. Las marcas que adoptan este enfoque logran sitios más rápidos, intuitivos y memorables.</p><figure><img src='assets/images/blog/diseno-ui-clean.jpg' alt='Interfaz minimalista moderna'></figure><blockquote>“Menos es más cuando cada elemento tiene un propósito.” — Avelion Design Team</blockquote><h2>Casos de éxito</h2><p>Una <strong>startup fintech</strong> que adoptó nuestro enfoque minimalista incrementó la retención de usuarios en un <strong>32 %</strong> en solo tres meses.</p></article>"
+  },
+  {
+    "id": 3,
+    "titulo": "El Futuro del Desarrollo Web impulsado por Inteligencia Artificial",
+    "extracto": "La IA redefine la creación web con código generativo, análisis predictivo y experiencias personalizadas.",
+    "imagen": "assets/images/blog/futuro-desarrollo-ia.jpg",
+    "fecha": "2025-10-28",
+    "categoria": "innovacion",
+    "keywords": ["IA en desarrollo web", "automatización de código", "tecnología 2026", "Avelion Labs", "desarrollo inteligente"],
+    "contenido": "<article><p>La <strong>inteligencia artificial</strong> está transformando el <em>desarrollo web</em>. Hoy, los frameworks inteligentes son capaces de generar código, optimizar rendimiento y analizar comportamiento del usuario en tiempo real.</p><figure><img src='assets/images/blog/ai-coding.jpg' alt='Generación de código asistida por IA'></figure><h2>El modelo híbrido de desarrollo</h2><p>En <strong>Avelion Developers</strong> exploramos la colaboración entre humanos y algoritmos para crear experiencias digitales <strong>adaptativas y autooptimizadas</strong>.</p><blockquote>“El desarrollo del futuro no reemplaza al programador, lo amplifica.” — Avelion Labs</blockquote><h2>Tendencias 2026</h2><p>Un <strong>78 %</strong> de los líderes tecnológicos planean incorporar IA al desarrollo antes de 2026, según un estudio de Avelion Labs.</p></article>"
+  },
+  {
+    "id": 4,
+    "titulo": "SEO Inteligente: cómo la IA está redefiniendo la visibilidad digital",
+    "extracto": "El SEO moderno une IA, análisis semántico y experiencia de usuario para lograr posicionamiento sostenible.",
+    "imagen": "assets/images/blog/seo-inteligente.jpg",
+    "fecha": "2025-10-28",
+    "categoria": "marketing",
+    "keywords": ["SEO inteligente", "IA para SEO", "posicionamiento orgánico", "análisis predictivo", "Avelion SEO Team"],
+    "contenido": "<article><p>El <strong>SEO inteligente</strong> va más allá de las palabras clave: combina <em>inteligencia artificial, intención del usuario y análisis semántico</em>. En <strong>Avelion Developers</strong> utilizamos datos predictivos para posicionar marcas de forma orgánica y sostenible.</p><h2>Análisis predictivo y optimización continua</h2><p>Con modelos de <strong>aprendizaje automático</strong> identificamos patrones de búsqueda y optimizamos el contenido antes de que las tendencias ocurran.</p><figure><img src='assets/images/blog/seo-ai-dashboard.jpg' alt='Panel SEO impulsado por IA'></figure><pre><code class='language-js'>const trendAI = new SEOAnalyzer();\ntrendAI.predict('consultas emergentes', {region: 'LATAM'});\ntrendAI.optimize('contenido corporativo');</code></pre><blockquote>“El SEO del futuro no sigue los algoritmos, los anticipa.” — Avelion SEO Team</blockquote><h2>Resultados medibles</h2><p>Empresas que aplicaron <strong>SEO inteligente con Avelion</strong> registraron un aumento promedio del <strong>65 %</strong> en tráfico orgánico en seis meses.</p></article>"
+  },
+  {
+    "id": 5,
+    "titulo": "Estrategia Digital Centrada en el Usuario: tecnología con empatía",
+    "extracto": "Diseña experiencias digitales que combinan datos, diseño y empatía para generar conexión y confianza.",
+    "imagen": "assets/images/blog/estrategia-usuario.jpg",
+    "fecha": "2025-10-28",
+    "categoria": "estrategia",
+    "keywords": ["estrategia UX", "experiencia del usuario", "diseño centrado en el usuario", "data-driven", "Avelion Developers"],
+    "contenido": "<article><p>En <strong>Avelion Developers</strong>, cada decisión tecnológica parte del entendimiento humano. <em>El usuario no es un dato, es una historia</em>. Conectamos diseño, datos y empatía para construir productos que realmente importan.</p><figure><img src='assets/images/blog/user-experience-map.jpg' alt='Mapa de experiencia de usuario'></figure><h2>Diseño emocional + data-driven</h2><p>Una estrategia digital centrada en el usuario fortalece la identidad de marca y mejora la conversión. Analizamos el recorrido completo para detectar puntos de fricción y transformarlos en oportunidades de conexión.</p><blockquote>“Las mejores experiencias digitales nacen de escuchar.” — Avelion UX Team</blockquote><h2>Impacto medible</h2><p>Una empresa del sector salud aumentó la satisfacción del usuario en un <strong>54 %</strong> y redujo la tasa de rebote en un <strong>28 %</strong> tras nuestra reestructuración UX.</p></article>"
+  },
+  {
+    "id": 6,
+    "titulo": "Arquitecturas Escalables: el pilar invisible del rendimiento digital",
+    "extracto": "Descubre cómo las arquitecturas modulares en la nube garantizan velocidad, seguridad y crecimiento sostenible.",
+    "imagen": "assets/images/blog/arquitectura-escalable.jpg",
+    "fecha": "2025-10-28",
+    "categoria": "tecnologia",
+    "keywords": ["arquitectura escalable", "microservicios", "infraestructura cloud", "rendimiento web", "Avelion Developers"],
+    "contenido": "<article><p>La <strong>escalabilidad</strong> es el pilar que sostiene el rendimiento digital. Diseñar con <em>componentes modulares y microservicios</em> garantiza estabilidad y adaptabilidad ante el crecimiento.</p><h2>Enfoque cloud-native</h2><p>En <strong>Avelion Developers</strong> implementamos arquitecturas basadas en la nube con metodologías CI/CD para optimizar rendimiento, seguridad y despliegue continuo.</p><figure><img src='assets/images/blog/cloud-infrastructure.jpg' alt='Infraestructura cloud modular'></figure><pre><code class='language-yaml'>services:\n  web:\n    image: avelion/web:latest\n    deploy:\n      replicas: 3\n      resources:\n        limits:\n          cpus: '1.0'\n          memory: 512M</code></pre><h2>Resultados comprobados</h2><p>La migración a la nube de un cliente tecnológico redujo costos en un <strong>27 %</strong> y mejoró la velocidad de carga en un <strong>45 %</strong>.</p></article>"
+  }
+]

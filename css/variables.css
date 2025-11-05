@@ -1,0 +1,345 @@
+/* ============================================================
+   Avelion Developers - Variables Globales de Branding
+   ------------------------------------------------------------
+   Este archivo define los tokens de diseño del sistema visual:
+   - Colores institucionales
+   - Tipografía
+   - Espaciado y radios
+   - Sombras y transiciones
+============================================================= */
+/* ============================================================
+   Avelion Developers - Tipografía Institucional
+   ------------------------------------------------------------
+   Helvetica Neue (Roman / Heavy)
+============================================================= */
+
+@font-face {
+    font-family: 'Helvetica Neue';
+    src: url('../assets/fonts/HelveticaNeue-Roman.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Helvetica Neue';
+    src: url('../assets/fonts/HelveticaNeue-Heavy.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* --- Soporte para animaciones basadas en ángulo (gradientes, rotaciones) --- */
+@property --d {
+    syntax: '<angle>';
+    inherits: true;
+    initial-value: 0deg;
+}
+
+/* ============================================================
+   PALETA DE COLORES INSTITUCIONAL
+============================================================= */
+:root {
+    /* 🌿 Colores Primarios */
+    --primary-color: #3eb489;      /* Menta Avelion */
+    --primary-light: #5cd2a7;
+    --primary-dark: #288c6b;
+
+    /* ⚫ Neutros y fondos */
+    --bg-color: #1F1F1F;                     /* Fondo principal */
+    --bg-alt: #242424;                       /* Secciones secundarias */
+    --surface-color: #3838386e;                /* Tarjetas y modales */
+    --bg-navbar-start:#7a7a7ac2;               /* Tarjetas y modales */
+    --bg-navbar-end:#1f1f1ff6;
+
+
+    /* 🌫️ Textos */
+    --text-color: #E6E6E6;                   /* Texto general */
+    --text-light: #BDBDBD;                   /* Texto secundario */
+    --text-dark: #111111;                    /* Texto sobre fondos claros */
+
+    /* ✨ Acentos */
+    --accent-color: #00C896;                 /* Destacado / Hover CTA */
+    --accent-gradient: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+
+    /* ❤️ Estados */
+    --success-color: #3CE897;
+    --warning-color: #FFBB33;
+    --error-color: #FF5555;
+}
+
+/* ============================================================
+   TIPOGRAFÍA
+============================================================= */
+:root {
+    --font-primary: 'Poppins', 'Inter', sans-serif;
+    --font-secondary: 'Manrope', 'Roboto', sans-serif;
+
+    --font-size-base: 16px;
+    --font-size-sm: 0.875rem;
+    --font-size-lg: 1.25rem;
+    --font-size-xl: 2rem;
+    --font-size-xxl: 3rem;
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+}
+
+/* ============================================================
+   ESPACIADO Y RADIOS
+============================================================= */
+:root {
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-pill: 50px;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 32px;
+    --space-xl: 64px;
+}
+
+/* ============================================================
+   SOMBRAS Y EFECTOS
+============================================================= */
+:root {
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.2);
+    --shadow-hard: 0 6px 20px rgba(0, 0, 0, 0.35);
+    --shadow-glow: 0 0 15px rgba(62, 180, 137, 0.5);
+
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.4s ease;
+    --transition-slow: 0.6s ease;
+}
+
+/* ============================================================
+   GRADIENTES Y DECORATIVOS
+============================================================= */
+:root {
+    --gradient-primary: linear-gradient(135deg, #3EB489, #00C896);
+    --gradient-dark: linear-gradient(180deg, #1F1F1F, #111111);
+    --gradient-surface: linear-gradient(145deg, #2A2A2A, #1F1F1F);
+}
+/* ============================================================
+   Avelion Developers - Main CSS
+   ------------------------------------------------------------
+   Contiene:
+   - Estilos globales
+   - Reset / Normalize
+   - Tipografía base
+   - Layout general y utilidades
+   - Separación por secciones (sin afectar estilos específicos)
+============================================================= */
+
+/* ============================
+   RESET / NORMALIZE
+============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: var(--font-size-base);
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-regular);
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ============================
+   IMÁGENES Y MEDIA
+============================ */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-base);
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ============================
+   CONTENEDORES Y UTILIDADES
+============================ */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.btn {
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-pill);
+  transition: var(--transition-base);
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-outline:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* ============================
+   TYPOGRAFÍA GENERAL
+============================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  color: var(--text-color);
+}
+
+p {
+  color: var(--text-light);
+  margin-bottom: var(--space-md);
+}
+
+/* ============================
+   SECCIONES GENERALES
+   Cada sección tendrá su propio CSS específico
+============================ */
+
+/* --- HERO --- */
+/* estilos base generales si aplica algo común */
+#hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- SERVICES --- */
+#services {
+  padding: var(--space-xl) 0;
+  background-color: var(--bg-alt);
+}
+
+.services-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* --- VALUE --- */
+.value-section {
+  position: relative;
+  padding: var(--space-xl) 0;
+  color: var(--text-color);
+}
+
+/* --- CTA --- */
+.cta-section {
+  position: relative;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  color: #fff;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: var(--surface-color);
+  color: var(--text-light);
+  padding: var(--space-lg) 0;
+}
+
+/* ============================
+   MODALES / OVERLAYS
+============================ */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+  background-color: var(--surface-color);
+  margin: 10% auto;
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  max-width: 600px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-light);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.close:hover {
+  color: var(--accent-color);
+}
+
+/* ============================
+   UTILIDADES / ANIMACIONES
+============================ */
+.fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================
+   MEDIA QUERIES
+============================ */
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "logo": "assets/images/logo/logo.svg",
+  "brand": {
+    "name": "Avelion Dev",
+    "tagline": "Estrategia. Diseño. Impacto."
+  },
+  "items": [
+    { "label": "Inicio", "link": "index.html" },
+    { "label": "Nosotros", "link": "about.html" },
+    { "label": "Portafolio", "link": "portfolio.html" },
+    { "label": "Blog", "link": "blog.html" },
+    { "label": "Contacto", "link": "contact.html", "cta": true }
+  ]
+}

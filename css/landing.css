@@ -1,0 +1,94 @@
+/* ============================================================
+   Avelion Developers - Landing Demo
+============================================================= */
+
+#hero-landing {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a, #0f0f0f);
+  text-align: center;
+  color: var(--text-color);
+  padding: var(--space-xl);
+}
+
+#hero-landing h1 {
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--space-sm);
+}
+
+#hero-landing p {
+  font-size: var(--font-size-lg);
+  color: var(--text-light);
+  margin-bottom: var(--space-md);
+}
+
+/* Features */
+#features {
+  padding: var(--space-xl) 0;
+  text-align: center;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.feature-card {
+  background: var(--surface-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-sm);
+}
+
+/* Testimonials */
+#testimonials {
+  background: var(--bg-alt);
+  padding: var(--space-xl) 0;
+  text-align: center;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.testimonial-card {
+  background: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  margin-bottom: var(--space-sm);
+  color: var(--text-light);
+}
+
+/* CTA final */
+#landing-cta-final {
+  background: linear-gradient(135deg, #2b2b2b, #111);
+  text-align: center;
+  padding: var(--space-xl);
+  color: var(--text-color);
+}
+
+#landing-cta-final .btn {
+  margin-top: var(--space-md);
+}

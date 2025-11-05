@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo 2 - Simulador de Campaña | Avelion Developers</title>
+
+  <!-- Estilos globales -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/campana.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section id="campana-hero">
+    <div class="hero-content">
+      <h1>Simulador de Campaña Digital</h1>
+      <p>Visualiza métricas clave de rendimiento (CTR, CPC y ROI) con datos dinámicos.</p>
+      <button id="reloadData" class="btn btn-primary">Actualizar datos simulados</button>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="campana-dashboard" class="container">
+    <h2>Métricas de rendimiento</h2>
+    <div id="metrics" class="metrics-grid">
+      <div class="metric-card">
+        <h3>CTR</h3>
+        <p id="ctr-value">-- %</p>
+      </div>
+      <div class="metric-card">
+        <h3>CPC</h3>
+        <p id="cpc-value">-- USD</p>
+      </div>
+      <div class="metric-card">
+        <h3>ROI</h3>
+        <p id="roi-value">-- %</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gráfico -->
+  <section id="chart-section" class="container">
+    <h2>Tendencia diaria de clics e impresiones</h2>
+    <canvas id="campaignChart" width="400" height="200"></canvas>
+  </section>
+
+  <!-- CTA -->
+  <section id="campana-cta">
+    <div class="cta-container">
+      <h2>Optimiza tus campañas con visión en tiempo real</h2>
+      <a href="../contact.html" class="btn btn-outline">Contáctanos</a>
+    </div>
+  </section>
+
+  <script src="../js/campana.js"></script>
+</body>
+</html>

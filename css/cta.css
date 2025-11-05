@@ -1,0 +1,172 @@
+/* ============================================================
+   Avelion Developers - CTA Section (Versión Sutil)
+   ------------------------------------------------------------
+   Fondo con movimiento de luz tenue y animaciones suaves.
+============================================================ */
+
+.cta-section {
+  position: relative;
+  overflow: hidden;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  text-align: center;
+  background: linear-gradient(145deg, #1a1a1a 0%, #111 100%);
+  isolation: isolate;
+}
+strong {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+/* === CAPA LIGERA DE TONO Y LUZ === */
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(62, 180, 137, 0.12), rgba(0, 0, 0, 0.8));
+  mix-blend-mode: overlay;
+  animation: subtleGlow 18s ease-in-out infinite alternate;
+  z-index: 1;
+}
+
+/* === DESTELLO SUAVE DE COLOR (INTERACTIVO) === */
+.cta-section::before {
+  content: "";
+  position: absolute;
+  inset: -150px;
+  background: radial-gradient(
+    circle at var(--x, 50%) var(--y, 50%),
+    rgba(62, 180, 137, 0.18),
+    transparent 70%
+  );
+  filter: blur(120px);
+  opacity: 0.4;
+  transition: opacity 0.6s ease, background 0.4s ease;
+  z-index: 0;
+}
+
+.cta-section:hover::before {
+  opacity: 0.6;
+}
+
+/* === CONTENIDO === */
+.cta-container {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+  padding: var(--space-xl) var(--space-md);
+}
+
+.cta-content h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: var(--primary-color);
+  text-shadow: 0 0 8px rgba(62, 180, 137, 0.25);
+  margin-bottom: var(--space-md);
+  animation: fadeUp 1.8s ease forwards;
+}
+
+.cta-content p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-lg);
+  line-height: 1.6;
+  animation: fadeUp 1.8s ease 0.3s forwards;
+}
+
+/* === BOTONES === */
+.cta-buttons {
+  display: flex;
+  gap: var(--space-lg);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-buttons .btn {
+  position: relative;
+  padding: 0.9em 1.8em;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  padding: 0.9rem 2rem;
+    font-size: 1rem;
+    color: #000;
+    background: linear-gradient(135deg, #00ffff, #0077ff);
+    border: none;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.15);
+}
+
+.btn-primary:hover {
+ background: linear-gradient(135deg, #0077ff, #00ffff);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.btn-outline {
+  background: transparent;
+}
+
+.btn-outline:hover {
+ background: linear-gradient(135deg, #0077ff, #00ffff);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+/* === ANIMACIONES === */
+@keyframes subtleGlow {
+  0% {
+    background: linear-gradient(120deg, rgba(62, 180, 137, 0.12), rgba(0, 0, 0, 0.8));
+  }
+  100% {
+    background: linear-gradient(300deg, rgba(62, 180, 137, 0.06), rgba(0, 0, 0, 0.9));
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .cta-section {
+    min-height: 55vh;
+  }
+
+  .cta-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .cta-content p {
+    font-size: 1rem;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .cta-buttons .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}

@@ -1,0 +1,79 @@
+/* ============================================================
+   Avelion Developers - Demo 2: Simulador de Campaña
+============================================================= */
+
+#campana-hero {
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #121212, #1f1f1f);
+  color: var(--text-color);
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+#campana-hero h1 {
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--space-sm);
+}
+
+#campana-hero p {
+  color: var(--text-light);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-md);
+}
+
+/* Dashboard */
+#campana-dashboard {
+  padding: var(--space-xl) 0;
+  text-align: center;
+}
+
+.metrics-grid {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.metric-card {
+  background: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  width: 200px;
+}
+
+.metric-card h3 {
+  color: var(--accent-color);
+  margin-bottom: var(--space-sm);
+}
+
+.metric-card p {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Chart section */
+#chart-section {
+  text-align: center;
+  padding: var(--space-xl) 0;
+}
+
+#campaignChart {
+  background: #181818;
+  border-radius: var(--radius-lg);
+  margin-top: var(--space-lg);
+  width: 100%;
+  max-width: 700px;
+}
+
+/* CTA */
+#campana-cta {
+  background: linear-gradient(135deg, #222, #111);
+  color: var(--text-color);
+  text-align: center;
+  padding: var(--space-xl);
+}

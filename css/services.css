@@ -1,0 +1,414 @@
+/* ============================================================
+   Avelion Developers - Services CSS
+   ------------------------------------------------------------
+   Estilos para la sección de Servicios, Carrusel de tecnologías
+   y Modal de Etapas con auto-carousel (timer).
+============================================================= */
+
+/* ============================================================
+   SECCIÓN: SERVICES GRID
+============================================================= */
+#services {
+  padding: var(--space-xl) 0;
+  background: var(--bg-alt);
+  position: relative;
+  overflow: hidden;
+}
+
+.services-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  align-items: stretch;
+}
+
+/* ============================================================
+   TARJETAS DE SERVICIOS
+============================================================= */
+.service-card {
+  background: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-card img {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--space-md);
+  filter: grayscale(50%);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hard);
+}
+
+.service-card:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+.service-card h3 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-sm);
+  color: var(--primary-color);
+}
+
+.service-card p {
+  color: var(--text-light);
+  font-size: var(--font-size-sm);
+  flex-grow: 1;
+  margin-bottom: var(--space-md);
+  line-height: 1.6;
+}
+
+.service-card .btn-vermas {
+  margin-top: var(--space-md);
+  background: var(--bg-alt);
+  color: var(--accent-color);
+  border: none;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-md);
+  box-shadow: 0 0 0 1.5px var(--primary-dark);
+  transition: all 0.3s ease;
+}
+
+.service-card .btn-vermas:hover {
+  background: var(--primary-light);
+  color: var(--bg-alt);
+  transform: scale(1.03);
+}
+
+/* ============================================================
+   TÍTULO DEL CARRUSEL DE TECNOLOGÍAS
+============================================================= */
+.tech-carousel-wrapper {
+  text-align: center;
+  margin: var(--space-xl) auto;
+  position: relative;
+}
+
+.tech-carousel-title {
+  font-family: var(--font-primary);
+  font-size: clamp(1.5rem, 2vw, 2rem);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-color);
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-lg);
+  display: inline-block;
+  overflow: hidden;
+  position: relative;
+}
+
+.tech-carousel-title span {
+  color: var(--accent-color);
+  display: inline-block;
+  transform: translateY(100%);
+  animation: titleSlide 1s ease forwards;
+}
+
+.tech-carousel-title strong {
+  color: var(--primary-color);
+  display: inline-block;
+  transform: translateY(100%);
+  animation: titleSlide 1s ease forwards 0.2s;
+}
+
+@keyframes titleSlide {
+  to { transform: translateY(0); }
+}
+
+/* Línea decorativa */
+.tech-carousel-title::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 3px;
+  margin: 0.6em auto 0;
+  background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+  border-radius: 5px;
+  animation: shimmer 2.5s linear infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.3; width: 20%; }
+  50% { opacity: 1; width: 60%; }
+}
+
+/* ============================================================
+   CARRUSEL DE TECNOLOGÍAS
+============================================================= */
+#services .slider {
+  position: relative;
+  width: 60vw;
+  max-width: 900px;
+  height: 100px;
+  margin: var(--space-xl) auto;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#services .slider::before,
+#services .slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#services .slider::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-alt) 0%, transparent 100%);
+}
+
+#services .slider::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-alt) 0%, transparent 100%);
+}
+
+#services .slider .slider-track {
+  display: flex;
+  align-items: center;
+  width: calc(160px * 18);
+  animation: scroll 35s linear infinite;
+}
+
+#services .slider .slide {
+  width: 160px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  opacity: 0.7;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+#services .slider .slide img {
+  width: 60px;
+  height: auto;
+  filter: grayscale(80%) brightness(1);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+#services .slider .slide:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+#services .slider .slide:hover img {
+  filter: grayscale(0%) brightness(1.2);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-160px * 9)); }
+}
+
+/* ============================================================
+   MODAL DE ETAPAS
+============================================================= */
+#stage-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  background: var(--surface-color);
+  margin: 5% auto;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  max-width: 700px;
+  position: relative;
+  box-shadow: var(--shadow-hard);
+  animation: modalIn 0.4s ease forwards;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ============================================================
+   CARRUSEL INTERNO DEL MODAL
+============================================================= */
+#carousel {
+  position: relative;
+  overflow: hidden;
+  padding: var(--space-lg);
+  transition: background 0.3s ease;
+}
+
+.carousel-card {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.carousel-card.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Cabecera */
+.carousel-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.stage-icon {
+  width: 100px;
+  height: 100px;
+}
+
+.stage-header-content h4 {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  color: var(--primary-color);
+}
+
+.stage-time {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--text-light);
+}
+
+/* Descripción y entregables */
+.stage-description {
+  font-size: 0.95rem;
+  color: var(--text-alt);
+  margin: 0.75rem 0 1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.stage-deliverables {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage-deliverables li {
+  margin: 0.3rem 0;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.stage-deliverables li::before {
+  content: "•";
+  color: var(--accent-color);
+  position: absolute;
+  left: 0;
+}
+
+/* Pie del modal */
+.stage-footer {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 0.75rem;
+  text-align: center;
+}
+
+/* ============================================================
+   INDICADOR Y PROGRESO AUTOMÁTICO
+============================================================= */
+#stage-indicator {
+  text-align: center;
+  margin-top: var(--space-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--accent-color);
+  position: relative;
+}
+
+/* Barra animada */
+#stage-indicator::after {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+  border-radius: 3px;
+  margin: 0.4em auto 0;
+  animation: progressBar 8s linear infinite;
+}
+
+@keyframes progressBar {
+  from { width: 0%; opacity: 0.6; }
+  to { width: 100%; opacity: 1; }
+}
+
+/* ============================================================
+   BOTONES DE NAVEGACIÓN
+============================================================= */
+#prev-stage, #next-stage {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(4px);
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+  z-index: 5;
+}
+
+#prev-stage.visible, #next-stage.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+#prev-stage:hover, #next-stage:hover {
+  background: var(--accent-color);
+  color: #fff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+#prev-stage { left: -50px; }
+#next-stage { right: -50px; }
+
+.modal-content:hover #prev-stage { left: var(--space-md); }
+.modal-content:hover #next-stage { right: var(--space-md); }
+
+/* ============================================================
+   RESPONSIVE DESIGN
+============================================================= */
+@media (max-width: 768px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card img { width: 60px; height: 60px; }
+  #services .slider { width: 90vw; height: 80px; }
+  #services .slider .slide { width: 120px; height: 80px; }
+  #services .slider .slide img { width: 45px; }
+  #prev-stage, #next-stage {
+    width: 35px;
+    height: 35px;
+    font-size: 1.1rem;
+  }
+}

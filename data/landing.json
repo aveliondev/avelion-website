@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "title": "Landing Adaptativa con HTML, JS y JSON",
+    "subtitle": "Simula la personalización de contenido para distintas audiencias de marketing.",
+    "cta_text": "Descubre cómo funciona"
+  },
+  "features": [
+    {
+      "icon": "💡",
+      "title": "Segmentación Dinámica",
+      "description": "Adapta el mensaje según el público objetivo, usando datos simples en JSON."
+    },
+    {
+      "icon": "📈",
+      "title": "Análisis en Tiempo Real",
+      "description": "Visualiza cómo cambia el rendimiento con distintos segmentos de usuarios."
+    },
+    {
+      "icon": "⚙️",
+      "title": "Fácil de Integrar",
+      "description": "Construido solo con HTML, JS y CSS: sin dependencias externas."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "María González",
+      "role": "Directora de Marketing",
+      "comment": "Nos permitió visualizar cómo personalizar campañas con contenido dinámico sin complicaciones."
+    },
+    {
+      "name": "Luis Romero",
+      "role": "Gerente de Operaciones",
+      "comment": "La simulación nos ayudó a entender el flujo operativo y la adaptabilidad del mensaje."
+    }
+  ]
+}

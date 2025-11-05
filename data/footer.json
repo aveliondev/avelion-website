@@ -1,0 +1,32 @@
+{
+  "brand": {
+    "logo": "assets/images/logo/logo.svg",
+    "name": "Avelion Developers",
+    "tagline": "Estrategia. Diseño. Impacto."
+  },
+  "links": {
+    "nav": [
+      { "label": "Inicio", "link": "index.html" },
+      { "label": "Nosotros", "link": "about.html" },
+      { "label": "Portafolio", "link": "portfolio.html" },
+      { "label": "Blog", "link": "blog.html" },
+      { "label": "Contacto", "link": "contact.html" }
+    ],
+    "social": [
+      { "icon": "assets/images/footer/facebook.svg", "link": "https://facebook.com/aveliondev" },
+      { "icon": "assets/images/footer/linkedin.svg", "link": "https://linkedin.com/company/aveliondev" },
+      { "icon": "assets/images/footer/instagram.svg", "link": "https://www.instagram.com/avelion.dev?igsh=OWQ3dXRtbXZsbG8x" },
+      { "icon": "assets/images/footer/github.svg", "link": "https://github.com/aveliondev" }
+    ]
+  },
+  "contact": {
+    "email": "aveliondeveloper@gmail.com",
+    "phone": "+52 56 6162 1222",
+    "address": "Ciudad de México, MX"
+  },
+  "legal": {
+    "text": "© 2025 Avelion Developers. Todos los derechos reservados.",
+    "policy": { "label": "Aviso de privacidad", "link": "#" },
+    "terms": { "label": "Términos y condiciones", "link": "#" }
+  }
+}

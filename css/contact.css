@@ -1,0 +1,180 @@
+/* ============================================================
+   Avelion Developers - Contact CSS Futurista Sutil con Parallax
+============================================================= */
+
+body, html {
+    margin-top: 2rem;
+    padding: 0;
+    height: 100%;
+    font-family: var(--font-primary, 'Helvetica', sans-serif);
+    background: #0a0a0a;
+}
+
+#contact {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    perspective: 1000px;
+    overflow: hidden;
+    padding: 0 1rem;
+}
+
+/* Fondo con parallax */
+.contact-bg {
+    position: absolute;
+    margin-top: 1rem;
+    top: 50%;
+    left: 50%;
+    width: 120%;
+    height: 120%;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.35) blur(2px);
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease-out;
+    z-index: 1;
+}
+
+/* Tarjeta */
+.contact-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 2rem 2rem;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+    transition: all 0.4s ease;
+}
+
+/* Titulos */
+.contact-container h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #00ffff;
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.3);
+}
+
+.contact-container .subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #a0f0ff;
+}
+
+.contact-container .description {
+    font-size: 1rem;
+    margin-bottom: 1.8rem;
+    color: #e0f7ff;
+}
+
+/* Formulario */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+    color: #00ffff;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 3px rgba(0, 255, 255, 0.2);
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.85rem 1.2rem;
+    border: 2px solid rgba(0, 255, 255, 0.2);
+    border-radius: 1rem;
+    background: rgba(0, 0, 0, 0.25);
+    color: #e0f7ff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(224, 247, 255, 0.4);
+    font-style: italic;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #00ffff;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.15);
+    outline: none;
+    transform: scale(1.01);
+}
+
+/* Botón */
+.contact-form button {
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    color: #000;
+    background: linear-gradient(135deg, #00ffff, #0077ff);
+    border: none;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.15);
+}
+
+.contact-form button:hover {
+    background: linear-gradient(135deg, #0077ff, #00ffff);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+/* Feedback */
+.form-feedback {
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+
+.form-feedback.success {
+    color: #00ff88;
+}
+
+.form-feedback.error {
+    color: #ff4c4c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container {
+        padding: 1.5rem 1.5rem;
+    }
+
+    .contact-container h2 {
+        font-size: 2rem;
+    }
+
+    .contact-container .subtitle {
+        font-size: 1rem;
+    }
+
+    .contact-form button {
+        padding: 0.75rem 1.8rem;
+        font-size: 0.95rem;
+    }
+}

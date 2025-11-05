@@ -1,0 +1,250 @@
+{
+  "avelion_offers": [
+    {
+     "sector": "Pequeños Negocios",
+      "icon_path": "assets/images/icons/pequenos_negocios.svg",
+      "producto": "Avelion Impulso Digital",
+      "descripcion": "Convierte tu negocio local en una marca digital moderna, automatizada y con presencia real en línea.",
+       "etapas": [
+        {
+          "nombre": "Fundación",
+          "icon_path": "assets/images/icons/foundation.svg",
+          "tiempo": "3 semanas",
+          "entregables": [
+            "Landing Page + Hosting + Dominio + Redes Sociales",
+            "Chatbot IA y branding inicial profesional"
+          ],
+          "precio_usd": 600,
+          "valor_agregado": "Chatbot IA, branding inicial, consultoría estratégica básica",
+          "presentacion": "En la etapa de Fundación construimos la base digital de tu negocio. Creamos una identidad sólida, presencia online y herramientas de comunicación que reflejan la esencia de tu marca.",
+          "descripcion": "Configuramos tu ecosistema digital inicial: registro de dominio, hosting optimizado, diseño de landing page profesional y vinculación con redes sociales. Incluye branding visual y chatbot IA básico para atención inicial al cliente."
+        },
+        {
+          "nombre": "Crecimiento",
+          "icon_path": "assets/images/icons/growth.svg",
+          "tiempo": "4 semanas",
+          "entregables": [
+            "Email marketing automatizado",
+            "CRM básico",
+            "Dashboards de métricas"
+          ],
+          "precio_usd": 980,
+          "valor_agregado": "IA segmentación de clientes, automatización de campañas",
+          "presentacion": "En Crecimiento te ayudamos a fidelizar y escalar. Automatizamos tus procesos comerciales y marketing para que cada contacto se convierta en oportunidad.",
+          "descripcion": "Implementamos un CRM con flujos de automatización, campañas de correo segmentadas y dashboards de desempeño. Usamos IA para analizar audiencias y optimizar la comunicación con tus clientes."
+        },
+        {
+          "nombre": "Optimización",
+          "icon_path": "assets/images/icons/optimization.svg",
+          "tiempo": "5 semanas",
+          "entregables": [
+            "Integración de inventarios",
+            "Reportes de ventas",
+            "Optimización de workflow"
+          ],
+          "precio_usd": 1260,
+          "valor_agregado": "IA predictiva de ventas y análisis de rendimiento",
+          "presentacion": "Durante la Optimización llevamos tu negocio a un nuevo nivel de eficiencia operativa con sistemas inteligentes conectados.",
+          "descripcion": "Unificamos tus herramientas de gestión (inventario, facturación, ventas) en un flujo centralizado. Los reportes se enriquecen con IA predictiva para anticipar ventas y ajustar procesos comerciales en tiempo real."
+        },
+        {
+          "nombre": "Expansión",
+          "icon_path": "assets/images/icons/expansion.svg",
+          "tiempo": "6 semanas",
+          "entregables": [
+            "E-commerce completo",
+            "Integraciones omnicanal",
+            "Branding consolidado"
+          ],
+          "precio_usd": 1540,
+          "valor_agregado": "IA tendencias de mercado y optimización de campañas",
+          "presentacion": "La Expansión es el salto hacia nuevos mercados. Convertimos tu marca en una experiencia digital integral con foco en crecimiento.",
+          "descripcion": "Desarrollamos tu tienda en línea con pasarelas de pago seguras, automatización de inventario y análisis de comportamiento del usuario. Aplicamos IA para detectar tendencias y mejorar estrategias de venta."
+        }
+      ]
+    },
+    {
+      "sector": "Startups",
+      "icon_path": "assets/images/icons/startups.svg",
+      "producto": "Avelion Startup Builder",
+      "descripcion": "Construye y valida tu idea con un MVP funcional, escalable y respaldado por inteligencia artificial.",
+       "etapas": [
+        {
+          "nombre": "Encendido",
+          "icon_path": "assets/images/icons/ignite.svg",
+          "tiempo": "4 semanas",
+          "entregables": [
+            "MVP funcional",
+            "Branding mínimo",
+            "Roadmap estratégico"
+          ],
+          "precio_usd": 930,
+          "valor_agregado": "IA análisis de mercado, validación de hipótesis, consultoría estratégica",
+          "presentacion": "Encendido es la chispa inicial de tu startup. Materializamos tu idea con visión técnica y estrategia de crecimiento.",
+          "descripcion": "Construimos un MVP funcional y realizamos validación temprana con usuarios. Aplicamos IA para evaluar el mercado y ajustar la propuesta de valor antes de escalar."
+        },
+        {
+          "nombre": "Aceleración",
+          "icon_path": "assets/images/icons/accelerate.svg",
+          "tiempo": "6 semanas",
+          "entregables": [
+            "Landing Page optimizada",
+            "Campañas automatizadas",
+            "Dashboard de métricas"
+          ],
+          "precio_usd": 1625,
+          "valor_agregado": "IA segmentación de usuarios, automatización de marketing, optimización de conversiones",
+          "presentacion": "La Aceleración impulsa tu startup hacia el mercado. Potenciamos la adquisición y medimos resultados en tiempo real.",
+          "descripcion": "Diseñamos landing pages optimizadas para conversión, configuramos funnels automatizados y sistemas de analítica avanzada para seguimiento de usuarios."
+        },
+        {
+          "nombre": "Escalamiento",
+          "icon_path": "assets/images/icons/scale.svg",
+          "tiempo": "8 semanas",
+          "entregables": [
+            "Plataforma full-stack",
+            "Integraciones API",
+            "UX/UI refinado"
+          ],
+          "precio_usd": 2780,
+          "valor_agregado": "IA predictiva de KPIs, prototipos de funcionalidades futuras, soporte escalable",
+          "presentacion": "En Escalamiento consolidamos tu producto con arquitectura sólida y diseño preparado para la expansión.",
+          "descripcion": "Desarrollamos backend y frontend escalables, mejoramos la experiencia de usuario y conectamos APIs con sistemas externos. IA predictiva analiza KPIs para priorizar mejoras."
+        },
+        {
+          "nombre": "Evolución",
+          "icon_path": "assets/images/icons/evolve.svg",
+          "tiempo": "10 semanas",
+          "entregables": [
+            "Ecosistema digital completo",
+            "Estrategia de branding avanzada"
+          ],
+          "precio_usd": 4180,
+          "valor_agregado": "IA para simulación de crecimiento y ROI, roadmap de expansión y preparación para inversión",
+          "presentacion": "Evolución representa el salto de tu startup a una marca global. Creamos bases para inversión, expansión y madurez tecnológica.",
+          "descripcion": "Implementamos sistemas modulares escalables, optimizamos infraestructura y preparamos tu startup para inversión mediante simulaciones de ROI con IA."
+        }
+      ]
+    },
+    {
+     "sector": "PYMES",
+      "icon_path": "assets/images/icons/pymes.svg",
+      "producto": "Avelion Crecimiento PYMES",
+      "descripcion": "Digitaliza tu empresa, automatiza procesos y potencia tus resultados con soluciones de IA y analítica avanzada.",
+      "etapas": [
+        {
+          "nombre": "Estabilización",
+          "icon_path": "assets/images/icons/stabilize.svg",
+          "tiempo": "4 semanas",
+          "entregables": [
+            "ERP básico",
+            "Branding corporativo",
+            "Reportes y dashboards estratégicos"
+          ],
+          "precio_usd": 1920,
+          "valor_agregado": "IA eficiencia y benchmarking, consultoría estratégica",
+          "presentacion": "Estabilización marca el inicio de tu transformación digital con bases sólidas y gestión profesional.",
+          "descripcion": "Desplegamos un ERP ligero para control operativo, unificamos reportes en dashboards y redefinimos el branding corporativo con métricas de desempeño iniciales."
+        },
+        {
+          "nombre": "Optimización",
+          "icon_path": "assets/images/icons/optimize.svg",
+          "tiempo": "5 semanas",
+          "entregables": [
+            "Automatización de procesos",
+            "Dashboards avanzados"
+          ],
+          "precio_usd": 2400,
+          "valor_agregado": "IA optimización financiera/operativa, análisis de rendimiento",
+          "presentacion": "Optimización lleva tu empresa a un nivel superior de productividad con decisiones impulsadas por datos.",
+          "descripcion": "Implementamos flujos automáticos en tareas operativas y optimizamos la gestión mediante dashboards con IA analítica y proyecciones financieras."
+        },
+        {
+          "nombre": "Innovación",
+          "icon_path": "assets/images/icons/innovate.svg",
+          "tiempo": "6 semanas",
+          "entregables": [
+            "Plataforma interna o app corporativa"
+          ],
+          "precio_usd": 3200,
+          "valor_agregado": "IA generativa para contenido y servicios, prototipado rápido",
+          "presentacion": "En Innovación transformamos la cultura digital de tu empresa con herramientas a medida.",
+          "descripcion": "Diseñamos una aplicación interna o plataforma personalizada, aplicando IA generativa para contenido, servicios o comunicación interna inteligente."
+        },
+        {
+          "nombre": "Liderazgo",
+          "icon_path": "assets/images/icons/lead.svg",
+          "tiempo": "8 semanas",
+          "entregables": [
+            "Ecosistema full-stack",
+            "BI avanzado"
+          ],
+          "precio_usd": 4480,
+          "valor_agregado": "IA predicción de mercado y simulación de estrategias",
+          "presentacion": "Liderazgo posiciona tu marca como referente digital en tu industria.",
+          "descripcion": "Creamos un entorno digital completo con BI avanzado, predicción de tendencias y análisis de mercado en tiempo real para la toma de decisiones ejecutivas."
+        }
+      ]
+    },
+    {
+       "sector": "Empresas",
+      "icon_path": "assets/images/icons/empresas.svg",
+      "producto": "Avelion Transformación Empresarial",
+      "descripcion": "Lidera la innovación y evoluciona hacia una gestión tecnológica integral con inteligencia empresarial.",
+      "etapas": [
+        {
+          "nombre": "Evaluación",
+          "icon_path": "assets/images/icons/assess.svg",
+          "tiempo": "4 semanas",
+          "entregables": [
+            "Auditoría digital",
+            "Mapa de procesos",
+            "Branding corporativo"
+          ],
+          "precio_usd": 2400,
+          "valor_agregado": "IA insights estratégicos, diagnóstico integral de procesos y marca",
+          "presentacion": "Evaluación es el diagnóstico que marca el camino de transformación digital.",
+          "descripcion": "Realizamos un mapeo de procesos, auditoría de infraestructura digital y evaluación de marca. IA analiza puntos críticos y oportunidades de mejora."
+        },
+        {
+          "nombre": "Transformación",
+          "icon_path": "assets/images/icons/transform.svg",
+          "tiempo": "6 semanas",
+          "entregables": [
+            "Arquitectura full-stack",
+            "Sistemas integrados"
+          ],
+          "precio_usd": 4000,
+          "valor_agregado": "IA para automatización de procesos críticos, integración de sistemas internos",
+          "presentacion": "En Transformación rediseñamos la estructura tecnológica de tu empresa para un nuevo estándar de eficiencia.",
+          "descripcion": "Desarrollamos una arquitectura digital robusta que conecta tus sistemas, automatiza procesos y permite escalar operaciones bajo una misma plataforma."
+        },
+        {
+          "nombre": "Innovación",
+          "icon_path": "assets/images/icons/innovate_emp.svg",
+          "tiempo": "8 semanas",
+          "entregables": [
+            "Prototipos de productos y servicios digitales"
+          ],
+          "precio_usd": 5600,
+          "valor_agregado": "IA generativa aplicada a innovación, testing rápido de nuevos productos",
+          "presentacion": "Innovación impulsa la creación de nuevos modelos digitales y servicios disruptivos.",
+          "descripcion": "Desarrollamos prototipos de productos digitales, apps o servicios tecnológicos basados en IA generativa para acelerar el ciclo de innovación."
+        },
+        {
+          "nombre": "Sostenibilidad",
+          "icon_path": "assets/images/icons/sustain.svg",
+          "tiempo": "10 semanas",
+          "entregables": [
+            "Ecosistema corporativo completo",
+            "Dashboards analíticos"
+          ],
+          "precio_usd": 8000,
+          "valor_agregado": "IA predictiva de mercado, optimización continua, estrategia global y escalabilidad",
+          "presentacion": "Sostenibilidad garantiza la permanencia y evolución digital de tu empresa.",
+          "descripcion": "Diseñamos un ecosistema digital escalable con analítica avanzada e IA predictiva. Implementamos estrategias globales de eficiencia y crecimiento continuo."
+        }
+      ]
+    }
+  ]
+}

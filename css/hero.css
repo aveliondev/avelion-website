@@ -1,0 +1,138 @@
+/* ============================================================
+   HERO SECTION - Avelion Developers
+   ------------------------------------------------------------
+   - Parallax 3D fluido (fondo + contenido + CTA)
+   - Efecto de profundidad con perspectiva
+   - Movimiento suave por scroll y mouse
+============================================================= */
+
+#hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  margin-top: 80px;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  color: var(--text-color);
+}
+
+/* -----------------------------
+   Fondo Parallax
+----------------------------- */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  z-index: 0;
+}
+
+.hero-bg .parallax-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5) saturate(1.1);
+  transform: translateZ(-200px) scale(1.05);
+  transition: transform var(--transition-slow);
+  will-change: transform;
+}
+
+
+/* -----------------------------
+   Contenido del Hero
+----------------------------- */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  text-align: center;
+  transform-style: preserve-3d;
+  transition: transform var(--transition-slow);
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: var(--space-md);
+  color: var(--text-color);
+  transform: translateZ(60px);
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--text-light);
+  margin: var(--space-lg);
+  transform: translateZ(40px);
+}
+
+.hero-cta {
+   padding: 0.9rem 2rem;
+    font-size: 1rem;
+    color: #000;
+    background: linear-gradient(135deg, #00ffff, #0077ff);
+    border: none;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 50px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.15);
+}
+.hero-cta:hover{
+ background: linear-gradient(135deg, #0077ff, #00ffff);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+ 
+/* -----------------------------
+   Overlay decorativo
+----------------------------- */
+#hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.123) 0%, rgba(31, 31, 31, 0.158) 100%);
+  z-index: 1;
+}
+
+/* -----------------------------
+   Animaciones de entrada
+----------------------------- */
+.hero-content > * {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroFadeUp 1s ease forwards;
+}
+
+.hero-content .hero-title {
+  animation-delay: 0.2s;
+}
+.hero-content .hero-subtitle {
+  animation-delay: 0.4s;
+}
+
+@keyframes heroFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -----------------------------
+   Responsivo
+----------------------------- */
+@media (max-width: 768px) {
+  #hero {
+    height: 90vh;
+  }
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+}

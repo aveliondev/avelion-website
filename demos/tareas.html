@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo 3 - Panel de Tareas | Avelion Developers</title>
+
+  <!-- Estilos globales -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/tareas.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section id="tareas-hero">
+    <div class="hero-content">
+      <h1>Panel de Tareas Operativas</h1>
+      <p>Gestiona procesos y flujos de trabajo en un tablero Kanban visual y dinámico.</p>
+      <button id="reloadTasks" class="btn btn-primary">Recargar tareas</button>
+    </div>
+  </section>
+
+  <!-- Kanban Board -->
+  <section id="kanban-board" class="container">
+    <h2>Gestión Visual de Procesos</h2>
+    <div id="kanban-columns" class="kanban-grid">
+      <!-- Columnas cargadas dinámicamente -->
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="tareas-cta">
+    <div class="cta-container">
+      <h2>Automatiza tus procesos operativos</h2>
+      <a href="../contact.html" class="btn btn-outline">Conoce más</a>
+    </div>
+  </section>
+
+  <script src="../js/tareas.js"></script>
+</body>
+</html>

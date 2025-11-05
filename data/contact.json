@@ -1,0 +1,27 @@
+{
+  "title": "Contáctanos",
+  "subtitle": "Estamos listos para impulsar tu proyecto digital",
+  "description": "Si tienes dudas, propuestas o quieres iniciar un proyecto con nosotros, completa el formulario y te responderemos a la brevedad.",
+  "background": "assets/images/contact/bg-contact.jpg",
+  "form": {
+    "name": {
+      "label": "Nombre completo",
+      "placeholder": "Ingresa tu nombre"
+    },
+    "email": {
+      "label": "Correo electrónico",
+      "placeholder": "Ingresa tu email"
+    },
+    "subject": {
+      "label": "Asunto",
+      "placeholder": "Motivo de tu mensaje"
+    },
+    "message": {
+      "label": "Mensaje",
+      "placeholder": "Escribe tu mensaje aquí"
+    },
+    "button": "Enviar mensaje"
+  },
+  "successMessage": "¡Gracias! Tu mensaje ha sido enviado correctamente.",
+  "errorMessage": "Hubo un error al enviar el mensaje. Intenta de nuevo."
+}

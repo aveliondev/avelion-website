@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 4 - Reporte de Productividad | Avelion Developers</title>
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/productividad.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section id="prod-hero">
+    <div class="hero-content">
+      <h1>Reporte de Productividad</h1>
+      <p>Visualiza el rendimiento de tu equipo con métricas operativas dinámicas y actualizables.</p>
+      <button id="reloadData" class="btn btn-primary">Actualizar Datos</button>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="prod-dashboard" class="container">
+    <h2>Indicadores Operativos</h2>
+
+    <div id="metrics-summary" class="metrics-grid">
+      <!-- Métricas cargadas dinámicamente -->
+    </div>
+
+    <canvas id="productivityChart"></canvas>
+  </section>
+
+  <!-- CTA -->
+  <section id="prod-cta">
+    <div class="cta-container">
+      <h2>Optimiza la eficiencia de tu operación</h2>
+      <a href="../contact.html" class="btn btn-outline">Solicita un diagnóstico</a>
+    </div>
+  </section>
+
+  <script src="../js/productividad.js"></script>
+</body>
+</html>

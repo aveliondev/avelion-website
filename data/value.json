@@ -1,0 +1,27 @@
+{
+  "title": "Nuestro Valor Diferencial",
+  "subtitle": "Fusionamos estrategia, creatividad y tecnología para diseñar soluciones digitales inteligentes que generan resultados medibles.",
+  "backgroundImage": "value-bg.jpg",
+  "cards": [
+    {
+      "icon": "innovation.svg",
+      "title": "Innovación Constante",
+      "description": "Exploramos y aplicamos tecnologías emergentes como IA, automatización y analítica avanzada para mantenerte siempre un paso adelante."
+    },
+    {
+      "icon": "quality.svg",
+      "title": "Calidad sin Compromisos",
+      "description": "Cada desarrollo pasa por validaciones técnicas y pruebas de experiencia de usuario, garantizando precisión, estabilidad y alto rendimiento."
+    },
+    {
+      "icon": "support.svg",
+      "title": "Acompañamiento Estratégico",
+      "description": "Trabajamos contigo como parte de tu equipo. Desde la planeación hasta la mejora continua, tu crecimiento es nuestro propósito."
+    },
+    {
+      "icon": "impact.svg",
+      "title": "Impacto Real",
+      "description": "Diseñamos tecnología que impulsa resultados medibles: eficiencia, posicionamiento y crecimiento sostenible para tu marca."
+    }
+  ]
+}
